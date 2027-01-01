@@ -1,0 +1,6 @@
+{
+  "name": "Yggdrasil",
+  "description": "Research notebook app inspired by NotebookLM with document import, streaming AI chat, summaries, clickable citations, and a modular self-hosted Odysseus backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

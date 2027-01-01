@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Yggdrasil</string>
+    <string name="tagline">Grounded research notebooks</string>
+    <string name="nav_back">Navigate back</string>
+    <string name="action_settings">Engine and server settings</string>
+    <string name="action_new_notebook">New notebook</string>
+    <string name="action_import_source">Import document</string>
+    <string name="action_send_message">Send question</string>
+    <string name="action_stop_streaming">Stop generating</string>
+    <string name="action_generate_summary">Generate summary</string>
+    <string name="action_test_connection">Test connection</string>
+    <string name="action_sync_notebooks">Sync notebooks</string>
+    <string name="notice_preview_mode_short">Preview mode — sample responses grounded in local passages</string>
+    <string name="notice_preview_mode_detail">Built-in Gemini AI requires Firebase, which is currently disabled. Connect a self-hosted Odysseus server in Settings for live AI responses.</string>
+    <string name="notice_on_device_ready">On-device runtime slot ready — no local model installed yet.</string>
+    <string name="empty_library_title">Start a research notebook</string>
+    <string name="empty_library_body">Create a notebook and import PDF, DOCX, or TXT sources to summarize documents and ask questions with clickable page citations.</string>
+    <string name="empty_sources_title">No documents yet</string>
+    <string name="empty_sources_body">Import PDF, DOCX, or plain text files from your device to index pages, read them alongside chat, and inspect cited passages.</string>
+    <string name="empty_chat_title">Ask your sources</string>
+    <string name="empty_chat_body">Every answer links back to exact source pages and passages you can click to verify inside the viewer.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_invalid_url">Enter a valid server URL starting with http:// or https://</string>
+    <string name="hint_search_notebooks">Search notebooks</string>
+    <string name="hint_ask_question">Ask a question about your sources…</string>
+    <string name="hint_search_document">Search inside this document</string>
+    <string name="label_sources">Sources</string>
+    <string name="label_chat">Chat</string>
+    <string name="label_viewer">Viewer</string>
+    <string name="label_split_view">Side-by-side</string>
+</resources>
